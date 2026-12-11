@@ -1,0 +1,30 @@
+# Secrets — NUNCA commitar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+service-account*.json
+
+# Databases & data
+*.db
+*.sqlite
+data/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+build/
+
+# IDEs & OS
+.idea/
+.vscode/
+.DS_Store
